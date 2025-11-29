@@ -1,0 +1,241 @@
+/* General Styles */
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f4f4f4;
+    color: #155e63;
+    line-height: 1.6;
+    transition: all 0.3s ease-in-out;
+}
+
+h1, h2 {
+    text-align: center;
+    font-weight: 700;
+    color: white;
+}
+
+p {
+    text-align: center;
+    margin: 0 auto;
+    max-width: 800px;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #155e63, #1f7a81);
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    margin-bottom: 25px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+.hero p {
+    font-size: 22px;
+    margin-bottom: 40px;
+}
+
+.cta-btn {
+    background-color: #ffffff;
+    color: #155e63;
+    padding: 15px 40px;
+    border: 2px solid #ffffff;
+    border-radius: 30px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s, transform 0.3s;
+}
+
+.cta-btn:hover {
+    background-color: #8b999a;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* Features Section */
+.features {
+    display: flex;
+    justify-content: center;
+    margin: 80px 20px;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.feature {
+    text-align: center;
+    max-width: 320px;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.feature img {
+    width: 70px;
+    height: 70px;
+    margin-bottom: 20px;
+}
+
+.feature h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #00796b;
+}
+
+.feature p {
+    font-size: 16px;
+    color: #555;
+}
+
+/* How It Works Section */
+.how-it-works {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #f9f9f9;
+}
+
+.how-it-works h2 {
+    font-size: 42px;
+    margin-bottom: 40px;
+    color: #155e63;
+}
+
+.steps {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+.step {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    width: 250px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.step:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.step h3 {
+    background-color: #2b7a78;
+    color: white;
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+    border-radius: 50%;
+    font-size: 26px;
+    margin: 0 auto 20px;
+}
+
+.step h4 {
+    font-size: 22px;
+    margin-bottom: 12px;
+    color: #00796b;
+}
+
+.step p {
+    font-size: 16px;
+    color: #555;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: white;
+    color: #155e63;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .logo {
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.navbar .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar .nav-links li {
+    display: inline;
+}
+
+.navbar .nav-links li a {
+    color: #155e63;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    position: relative;
+    transition: color 0.3s ease-in-out;
+}
+
+.navbar .nav-links li a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 3px;
+    background-color: #155e63;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: width 0.3s ease-in-out;
+}
+
+.navbar .nav-links li a:hover::after {
+    width: 100%;
+}
+
+.navbar .nav-links li a:hover {
+    color: #1f7a81;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .features, .steps {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
